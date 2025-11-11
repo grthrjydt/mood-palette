@@ -1,0 +1,7 @@
+{
+  "name": "Mood Palette",
+  "description": "A beautiful diary application to track your daily moods and reflections on a calendar, complete with weather tracking, mood statistics, and a dark mode.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
